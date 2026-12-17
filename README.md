@@ -57,7 +57,7 @@ bash Logiciels\&IDE\&WSL/OpenFOAM/install_openfoam2412.sh
 ## Démarrage rapide — TP Poiseuille
 
 ```bash
-git clone https://github.com/ChrisVhk/Etudiants
+git clone https://github.com/ENSM-Nantes-GM/s6-fon-mecaflu-poiseuille-openfoam Etudiants
 cd Etudiants/MecaFlux/Poiseuille
 bash tp_poiseuille.sh all
 ```
